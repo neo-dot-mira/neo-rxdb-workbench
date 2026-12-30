@@ -1,0 +1,2 @@
+FIRST PROCESS: actual detached-window commit visible on both grids
+PASS NEW PROCESS: same persistent profile, all-new App Worker read 10002/rev1 from actual IndexedDB; both rendered grids agree
