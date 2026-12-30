@@ -1,0 +1,11 @@
+{
+  "appPath": "../../apps/rxdbInventory/app.mjs",
+  "basePath": "../../",
+  "environment": "development",
+  "mainPath": "../node_modules/neo.mjs/src/Main.mjs",
+  "mainThreadAddons": ["DockFlip", "DragDrop", "Navigator", "Stylesheet"],
+  "themes": ["neo-theme-neo-light"],
+  "useSharedWorkers": true,
+  "useAiClient": false,
+  "workerBasePath": "../../node_modules/neo.mjs/src/worker/"
+}
