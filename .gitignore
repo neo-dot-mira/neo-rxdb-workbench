@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.npm-cache/
+apps/rxdbInventory/sdk.mjs
+*.png

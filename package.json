@@ -1,0 +1,39 @@
+{
+  "name": "neo-rxdb-workbench-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build:themes": "node node_modules/neo.mjs/buildScripts/build/themes.mjs -f -n -t theme-neo -e dev",
+    "build:client": "esbuild client.mjs --bundle --platform=browser --format=esm --outfile=apps/rxdbInventory/sdk.mjs",
+    "serve": "node serve.mjs",
+    "test": "node check.mjs",
+    "test:persist": "node persist.mjs"
+  },
+  "dependencies": {
+    "neo.mjs": "14.3.0",
+    "rxdb": "17.8.0",
+    "rxjs": "7.8.2"
+  },
+  "devDependencies": {
+    "@fortawesome/fontawesome-free": "7.3.1",
+    "acorn": "8.19.2",
+    "autoprefixer": "10.7.1",
+    "chalk": "6.0.1",
+    "commander": "15.1.0",
+    "cssnano": "10.3.0",
+    "envinfo": "7.21.0",
+    "esbuild": "0.28.2",
+    "fs-extra": "11.4.1",
+    "inquirer": "16.0.3",
+    "marked": "18.4.5",
+    "parse5": "8.1.1",
+    "postcss": "8.5.35",
+    "typescript": "5.6.3",
+    "@playwright/test": "1.63.0"
+  },
+  "license": "MIT"
+}
